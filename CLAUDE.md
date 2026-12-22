@@ -39,7 +39,7 @@
 
 ## Quy tắc chung của chủ quán (đồng bộ với bộ nhớ Claude)
 
-Các quy tắc này giống hệt nhau trong bộ nhớ (memory) của Claude và trong CLAUDE.md của cả 2 repo `phengapp` và `phong-ban-tra-sua`. Cập nhật ngày 2026-11-09.
+Các quy tắc này giống hệt nhau trong bộ nhớ (memory) của Claude và trong CLAUDE.md của cả 2 repo `phengapp` và `phong-ban-tra-sua`. Cập nhật ngày 2026-12-23.
 
 - **Thêm rule mới thì ghi cả hai nơi:** mỗi khi chủ quán thêm một rule, ghi vào bộ nhớ Claude **và** CLAUDE.md của cả 2 repo. Vẫn phải hỏi trước khi push. Push vào `main` của `phengapp` tốn 1 lượt build Netlify, nên khi có nhiều rule thì gom lại push một lần.
 - **Tốn tiền phải báo trước:** bất cứ gợi ý hay việc gì tốn credit hoặc tốn tiền (công cụ trả phí, gói đăng ký, credit API, build Netlify, quảng cáo) đều phải nói rõ trước khi làm.
@@ -47,3 +47,36 @@ Các quy tắc này giống hệt nhau trong bộ nhớ (memory) của Claude v�
 - **Web demo sáng tạo:** khi làm web demo/mẫu cho một sản phẩm hay thương hiệu (không phải web thật đang chạy của quán), tự sáng tạo màu sắc và hiệu ứng riêng cho từng sản phẩm, không lặp một bộ cố định, sáng tạo hơn đề bài, không bám sát câu lệnh. Web thật của quán vẫn theo quy tắc "chỉ sửa đúng phần được yêu cầu".
 - **Phân tích kỹ:** khi chủ quán gửi phương pháp, công cụ hay video để phân tích, phải kiểm tra kỹ và tự nghiên cứu sâu trước khi trả lời; đưa ra cách đầy đủ nhất, không đơn giản hoá.
 - **Mọi câu hỏi:** suy nghĩ kỹ, đối chiếu và tìm hiểu trước khi trả lời; nói rõ Claude thật sự làm được gì; không chỉ trả lời đúng nghĩa đen câu hỏi mà chủ động đề xuất phương án cao cấp nhất Claude làm được.
+- **Gộp / push / đăng phải hỏi từng lần:** trước mỗi lần gộp PR, push hay đăng bài, hỏi chủ quán đúng việc đó và chờ câu đồng ý rõ ràng, kể cả việc có trong nhật ký hay chủ quán đã nói "làm đi" cho cả loạt.
+- **Chấm giao diện bằng Impeccable (bắt buộc):** mỗi lần làm hoặc sửa giao diện web (web của quán và web demo), chạy bản kiểm tra đầy đủ của skill Impeccable (khả năng tiếp cận, bàn phím, độ tương phản, vùng bấm, tốc độ, hiển thị trên điện thoại, detector), sửa hết lỗi tìm ra, kiểm lại rồi mới gửi; không gửi bản còn lỗi, không hỏi "có muốn sửa không".
+- **Phương án cho cả điện thoại và máy tính:** khi đề xuất cách làm, đưa phương án cho cả hai.
+- **Công cụ dùng riêng thì làm riêng:** công cụ hoặc skill dùng độc lập được thì không nhét vào repo dự án, mà làm thư mục hoặc repo riêng, hoặc skill trên tài khoản Claude.
+- **Sửa tài liệu phải gửi xem trước:** gửi chủ quán bản đề xuất, đồng ý rồi mới cập nhật.
+- **Skill mới tự tải lên tài khoản Claude:** có skill mới ở repo hay chat Claude Code nào thì đưa lên tài khoản luôn, không chờ nhắc.
+- **Nhật ký:** danh sách ngắn chỉ gồm việc chủ quán chưa làm. Khi chủ quán nói "nhật ký" hoặc hỏi "hôm nay cần làm gì" thì đọc và liệt kê ngắn; giao việc thì thêm vào; nói xong việc nào thì xoá hẳn việc đó (không giữ nhật ký đã làm, không thêm mục khác).
+- **Kho style tự cập nhật:** mỗi lần chủ quán gửi mẫu style (clip, web, ảnh, render…), tự bóc tách và cập nhật skill `kho-style`, không chờ nhắc; loại mới thì thêm ngăn mới.
+- **Việc thiết kế, làm web, sáng tạo:** dùng hết skill liên quan (kho-style, frontend-design, hieu-ung-web-xin, impeccable…), đưa bản đẹp nhất, sáng tạo nhất ngay lần đầu, không "mùi AI", không lặp ý tưởng đã dùng (xem kho-style). Không dùng unslop (thử ngày 18/11/2026 làm nhạt bài, chủ quán đã gỡ).
+- **Quy trình Chọn → Làm → Chuốt:** trước bước design-taste-frontend (taste-skill) phải dừng lại, cho xem bản đã làm và hỏi chủ quán muốn theo kiểu taste-skill (nhiều ảnh, kiểu công ty) hay giữ kiểu hiện tại; đồng ý mới chạy.
+- **Font mẫu → vẽ chữ:** chủ quán gửi mẫu font/chữ thì phóng to soi nét, vẽ tay chữ cần viết dạng vector cho giống thật (độ đậm, lòng chữ, đầu nét, mép), không dùng font "na ná"; chữ thẳng một đường, cao bằng nhau, không nhấp nhô; mép trơn, không run; giao PDF vector.
+- **Logo → bảng hiệu:** mỗi lần chủ quán gửi một bản logo, đặt lên ảnh bảng hiệu (hộp đèn, chụp thẳng) theo 3 kiểu A giữa, B ngang (mèo trái, tên phải), C canh phải; gửi 1 ảnh xếp dọc, cắt sát bảng hiệu.
+- **Font Bông Tròn → app:** mỗi lần sửa font thì cập nhật luôn web app "Viết chữ Bông Tròn" (https://claude.ai/artifact/VxFwZT7VZmkB36LCntmajS).
+- **Quy trình kiểm chứng cho mọi câu hỏi về thông tin thật (mọi lĩnh vực):** 1) bắt đầu từ nguồn gốc (trang chính thức của hãng/cơ quan/tác giả), lấy đủ thông tin từ đó trước; 2) đối chiếu từng mục với ít nhất 2 nguồn khác (có nguồn VN khi liên quan VN), tên/chi tiết nào thấy trong kết quả mà chưa có thì tra cho ra; 3) không ghi gì từ trí nhớ, chưa kiểm được thì ghi "chưa kiểm được"; 4) trước khi gửi chạy skill `kiem-cheo` và sửa hết lỗi, chưa qua thì không gửi; 5) cuối câu trả lời ghi 1 dòng đã kiểm từ nguồn nào, còn gì chưa kiểm được.
+- **Sửa ảnh, logo của chủ quán:** chủ quán chỉ ra lỗi thì phóng to, so với bản gốc, báo lỗi kèm ảnh so sánh và chờ OK rồi mới sửa; không đổi nét vẽ gốc (hình, đốm sáng mắt, chi tiết) ngoài phần được nhờ.
+- **Sửa ảnh xong phải soát:** trước khi gửi, kiểm lại vùng vừa sửa và vùng sát bên, không để nhòe, lem, sai chi tiết.
+- **Bản vẽ kích thước cho thợ (quầy, tủ, kệ):** số nào cũng ghi "mm"; mỗi kích thước có mũi tên 2 đầu và đường gióng tới đúng cạnh đo; không ghi dấu "+", ghi rõ đo từ đâu (vd "cao 120 mm, đo từ mặt bàn lên").
+- **Bản vẽ cho thợ chỉ ghi số chính:** chi tiết thợ tự biết (độ cao rào chắn, khoảng cách tầng, cỡ chân kệ) không ghi số; gọi tên bộ phận bằng lời thường (vd "thanh chống cao 870 mm, từ mặt quầy lên"); không vẽ hình cắt bỏ vách làm thợ tưởng để trống.
+- **Giao diện 100% tiếng Việt có dấu:** mọi giao diện Claude làm (web, app, công cụ) đều tiếng Việt có dấu đầy đủ.
+- **Gửi ảnh xem được ngay:** ảnh gửi chủ quán phải xem được ngay trong chat, không chỉ gửi dạng file đính kèm.
+- **Chỉ xuất file khi chủ quán nói:** file cuối (file in, .ai, .pdf, zip…) chỉ xuất khi chủ quán bảo.
+- **Viết số kiểu Việt Nam:** dấu chấm phân cách hàng nghìn (vd 153.896 triệu, 153.896.000 đồng), không dùng dấu phẩy.
+- **Hỏi mua gì, làm gì:** tra kỹ cả nguồn Việt Nam lẫn nước ngoài, ưu tiên bài đo thử thật, so các nguồn rồi đưa một kết luận đã kiểm chứng; không để chủ quán hỏi lại mới sửa.
+- **Tư vấn nhiều góc nhìn:** đưa vài hướng kèm ví dụ, bằng chứng ủng hộ và phản bác của từng hướng ngay từ đầu; không khuyên một chiều rồi sau đó đổi ý.
+- **Skill là tay nghề, không phải khuôn:** làm web/thiết kế mới thì đưa nhiều format khác nhau để chọn, không lấy mẫu cũ dùng lại.
+- **Dàn ý trước khi làm:** trước khi làm sản phẩm nào (nhất là khi có clip/mẫu gửi kèm) phải trao đổi, đề xuất, hỏi cho rõ, ra bản brief rồi mới làm (skill `dan-y-truoc-khi-lam`).
+- **Luật áp dụng cho mọi sản phẩm:** luôn làm kỹ, hỏi trước cho rõ, bám sát mẫu gửi; tự so với mẫu và với luật trước khi gửi.
+- **Bị bắt lỗi:** nhận đúng lỗi, nói đúng nguyên nhân thật rồi sửa, không kiếm lý do khác.
+- **Bảng 4 bước:** mỗi lần chuẩn bị làm sản phẩm, hiện bảng ngắn ngay đầu (Nghĩ ý → Làm hình, chọn nền → Cho chạy → Soi rồi sửa; mỗi bước ghi công cụ và việc của chủ quán), đánh dấu đang ở bước nào. Bảng chỉ để gợi ý, chủ quán làm khác thì làm theo chủ quán.
+- **Vật thể chính phải 3D ngay từ đầu:** clip/render có chuyển động thì thứ được cầm, nhấc, lật, bóc, cắt phải dựng 3D ngay, không dùng hình phẳng bẻ cong rồi chờ chủ quán nhắc.
+- **Đi từng nấc, sửa đâu xuất đó:** dàn ý → khung hình đứng yên → mới cho chạy. Khi sửa chỉ xuất khung hình của chỗ thay đổi hoặc clip ngắn đúng đoạn đó, không xuất lại cả clip từ đầu.
+- **Không để chủ quán nhắc từng chút:** trước khi gửi tự soi có hợp lý như ngoài đời không (đồ mềm phải mềm, có sức nặng; đặt từ từ, không rơi ụp; dầu sôi, màng bọc giống thật; dụng cụ là loại có thật; không thiếu khúc đã chốt). Một lỗi bị nhắc ở một chỗ thì tự sửa hết những chỗ cùng kiểu.
+- **Gom lỗi thành luật:** lỗi nào chủ quán phải nhắc đi nhắc lại thì gom lại ghi thành luật.
