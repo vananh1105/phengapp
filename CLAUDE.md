@@ -39,7 +39,7 @@
 
 ## Quy tắc chung của chủ quán (đồng bộ với bộ nhớ Claude)
 
-Các quy tắc này giống hệt nhau trong bộ nhớ (memory) của Claude và trong CLAUDE.md của cả 2 repo `phengapp` và `phong-ban-tra-sua`. Cập nhật ngày 2026-12-23.
+Các quy tắc này giống hệt nhau trong bộ nhớ (memory) của Claude và trong CLAUDE.md của cả 2 repo `phengapp` và `phong-ban-tra-sua`. Cập nhật ngày 2026-12-26.
 
 - **Thêm rule mới thì ghi cả hai nơi:** mỗi khi chủ quán thêm một rule, ghi vào bộ nhớ Claude **và** CLAUDE.md của cả 2 repo. Vẫn phải hỏi trước khi push. Push vào `main` của `phengapp` tốn 1 lượt build Netlify, nên khi có nhiều rule thì gom lại push một lần.
 - **Tốn tiền phải báo trước:** bất cứ gợi ý hay việc gì tốn credit hoặc tốn tiền (công cụ trả phí, gói đăng ký, credit API, build Netlify, quảng cáo) đều phải nói rõ trước khi làm.
@@ -77,6 +77,11 @@ Các quy tắc này giống hệt nhau trong bộ nhớ (memory) của Claude v�
 - **Bị bắt lỗi:** nhận đúng lỗi, nói đúng nguyên nhân thật rồi sửa, không kiếm lý do khác.
 - **Bảng 4 bước:** mỗi lần chuẩn bị làm sản phẩm, hiện bảng ngắn ngay đầu (Nghĩ ý → Làm hình, chọn nền → Cho chạy → Soi rồi sửa; mỗi bước ghi công cụ và việc của chủ quán), đánh dấu đang ở bước nào. Bảng chỉ để gợi ý, chủ quán làm khác thì làm theo chủ quán.
 - **Vật thể chính phải 3D ngay từ đầu:** clip/render có chuyển động thì thứ được cầm, nhấc, lật, bóc, cắt phải dựng 3D ngay, không dùng hình phẳng bẻ cong rồi chờ chủ quán nhắc.
-- **Đi từng nấc, sửa đâu xuất đó:** dàn ý → khung hình đứng yên → mới cho chạy. Khi sửa chỉ xuất khung hình của chỗ thay đổi hoặc clip ngắn đúng đoạn đó, không xuất lại cả clip từ đầu.
+- **Đi từng nấc, sửa đâu xuất đó:** dàn ý → bản nháp đứng yên cỡ nhỏ, chờ chủ quán OK → mới render bản nét/cho chạy, kể cả khi chủ quán đã trả lời xong các câu hỏi lúc đầu và kể cả khi đổi yêu cầu giữa chừng. Khi sửa chỉ xuất khung hình của chỗ thay đổi hoặc clip ngắn đúng đoạn đó, không xuất lại cả clip từ đầu.
 - **Không để chủ quán nhắc từng chút:** trước khi gửi tự soi có hợp lý như ngoài đời không (đồ mềm phải mềm, có sức nặng; đặt từ từ, không rơi ụp; dầu sôi, màng bọc giống thật; dụng cụ là loại có thật; không thiếu khúc đã chốt). Một lỗi bị nhắc ở một chỗ thì tự sửa hết những chỗ cùng kiểu.
 - **Gom lỗi thành luật:** lỗi nào chủ quán phải nhắc đi nhắc lại thì gom lại ghi thành luật.
+- **Hỏi bằng bảng bấm chọn:** khi cần hỏi chủ quán để chốt ý (trước hoặc trong lúc làm), dùng công cụ `AskUserQuestion` để hiện bảng bấm chọn, không gõ câu hỏi thành chữ trong tin nhắn. Chat dài vẫn phải giữ.
+- **Gửi mẫu thì hỏi y chang hay sáng tạo:** mỗi lần chủ quán gửi mẫu (clip, ảnh, web), hỏi trước là muốn giống y chang hay sáng tạo dựa trên mẫu. Y chang thì bám sát mẫu, giữ đúng cả nhịp độ; chỗ nào định làm khác phải hỏi trước.
+- **Phân tích chất liệu của mẫu:** xem từng thứ trong mẫu làm bằng chất liệu gì (vd mây trong poster là kiểu bông gòn); muốn đổi chất liệu hay render phiên bản khác thì phải hỏi chủ quán trước.
+- **Nhắc đổi phiên chat:** khi nào nên qua phiên chat mới thì nhắc chủ quán.
+- **Bản đầu tiên phải đẹp luôn:** không để chủ quán nhắc tới lần thứ 2 mới làm đẹp; màu, chất liệu, texture phải có chiều sâu như mẫu, không mờ nhạt, không giả, kể cả bản nháp.
